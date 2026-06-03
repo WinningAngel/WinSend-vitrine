@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Permet au site (application sur une seule page) de fonctionner sur toutes les URL
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
